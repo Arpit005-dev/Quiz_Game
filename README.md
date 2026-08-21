@@ -26,25 +26,13 @@ The application utilizes a glassmorphism UI design, complete with gradient effec
 *(Add screenshots of your Start Screen, Quiz Screen, and Result Screen here)*
 
 ## 📂 Project Structure
-```text
-quiz-app/
+quiz-app
 │
-├── index.html   # Main HTML structure and semantic markup
-├── style.css    # Styling, Layout, and UI aesthetics
-├── script.js    # Logic, state management, and DOM manipulation
-└── README.md    # Project documentation
-```
-
-## 🚀 How to Run Locally
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/yourusername/modern-quiz-app.git
-   ```
-2. Navigate to the project directory:
-   ```bash
-   cd modern-quiz-app
-   ```
-3. Open `index.html` in your favorite web browser. No local server or build tools are required!
+├──   index.html   # Main HTML structure and semantic markup                                                                                                       
+├──   README.md    # Project documentation                                                                                                          
+├──   script.js    # Logic, state management, and DOM
+└──   style.css    # Styling, Layout, and UI aesthetics   
+                     
 
 ## 🧠 JavaScript Functionality Highlights
 - **State Management:** Handles scores, timer, current question index, and stored user answers efficiently using isolated state variables.

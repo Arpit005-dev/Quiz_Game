@@ -6,8 +6,6 @@
 
 <p align="center">
   <a href="YOUR_LIVE_DEMO_URL">🌐 Live Demo</a>
-  •
-  <a href="YOUR_GITHUB_REPO_URL">📂 Source Code</a>
 </p>
 
 ---

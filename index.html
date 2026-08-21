@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern UI/UX Quiz</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main id="app-container">
+        <!-- Start Screen -->
+        <section id="start-screen" class="screen active">
+            <div class="glass-card">
+                <div class="logo">⚡ DevQuiz</div>
+                <h1>Test Your Web Dev Skills</h1>
+                <p>Challenge yourself with our modern web development quiz. Covering HTML, CSS, JavaScript, and the DOM.</p>
+                <div class="quiz-info">
+                    <span><i class="icon">📝</i> 10 Questions</span>
+                    <span><i class="icon">⏱️</i> 30s per question</span>
+                </div>
+                <div class="best-score-display">Best Score: <span id="best-score-start">0</span>%</div>
+                <button id="btn-start" class="btn-primary">Start Quiz</button>
+            </div>
+        </section>
+
+        <!-- Quiz Screen -->
+        <section id="quiz-screen" class="screen hidden">
+            <div class="glass-card quiz-card">
+                <header class="quiz-header">
+                    <div class="counter">Question <span id="current-q-num">1</span> of <span id="total-q-num">10</span></div>
+                    <div class="timer-container">
+                        <div class="timer-ring"></div>
+                        <span id="timer">30</span>s
+                    </div>
+                </header>
+                
+                <div class="progress-bar-container">
+                    <div id="progress-bar"></div>
+                </div>
+
+                <div class="question-container">
+                    <h2 id="question-text">Question goes here?</h2>
+                    <div id="options-container" class="options-grid">
+                        <!-- Options injected by JS -->
+                    </div>
+                </div>
+
+                <footer class="quiz-footer">
+                    <button id="btn-prev" class="btn-secondary" disabled>Previous</button>
+                    <div class="current-score">Score: <span id="live-score">0</span></div>
+                    <button id="btn-next" class="btn-primary" disabled>Next Question</button>
+                </footer>
+            </div>
+        </section>
+
+        <!-- Result Screen -->
+        <section id="result-screen" class="screen hidden">
+            <div class="glass-card result-card">
+                <h2>Quiz Completed! 🎉</h2>
+                <div class="score-circle">
+                    <span id="final-percentage">100%</span>
+                </div>
+                <div class="score-details">
+                    <p>Total Questions: <span id="res-total">10</span></p>
+                    <p class="correct-text">Correct Answers: <span id="res-correct">0</span></p>
+                    <p class="incorrect-text">Incorrect Answers: <span id="res-incorrect">0</span></p>
+                    <p>Best Score: <span id="res-best">0</span>%</p>
+                </div>
+                <div class="result-actions">
+                    <button id="btn-review" class="btn-secondary">Review Answers</button>
+                    <button id="btn-restart" class="btn-primary">Restart Quiz</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Review Screen -->
+        <section id="review-screen" class="screen hidden">
+            <div class="glass-card review-card">
+                <h2>Review Answers</h2>
+                <div id="review-container">
+                    <!-- Review items injected by JS -->
+                </div>
+                <button id="btn-restart-review" class="btn-primary">Restart Quiz</button>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

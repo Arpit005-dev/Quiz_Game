@@ -1,6 +1,6 @@
 <p align="center"> <h1>🧠 Modern Web Dev Quiz Application </h1> </p>
 
-  <a href="YOUR_LIVE_DEMO_URL">🌐 Live Demo</a>
+  <a href="https://quiz-game-beta-rust.vercel.app/">🌐 Live Demo</a>
 
 
 ---

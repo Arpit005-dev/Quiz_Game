@@ -1,12 +1,7 @@
-# 🧠 Modern Web Dev Quiz Application
+<p align="center"> <h1>🧠 Modern Web Dev Quiz Application </h1> </p>
 
-<p align="center">
-  <strong>A modern, responsive Web Development Quiz built with pure HTML, CSS & JavaScript.</strong>
-</p>
-
-<p align="center">
   <a href="YOUR_LIVE_DEMO_URL">🌐 Live Demo</a>
-</p>
+
 
 ---
 
@@ -46,7 +41,7 @@ It features a modern **glassmorphism interface**, neon-style accents, smooth ani
 | **CSS3**            | Styling, layouts, animations & responsive design |
 | **JavaScript ES6+** | Quiz logic, DOM manipulation & state management  |
 | **LocalStorage**    | Best-score persistence                           |
-| **Git & GitHub**    | Version control & project hosting                |
+| **Git,GitHub & Vercel**    | Version control & project hosting                |
 
 ---
 

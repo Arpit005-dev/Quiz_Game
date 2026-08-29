@@ -66,10 +66,12 @@ It features a modern **glassmorphism interface**, neon-style accents, smooth ani
 ```text
 quiz-app/
 │
+├── README.md        # Project documentation
 ├── index.html       # Main HTML structure
-├── style.css        # Styling, layout & animations
 ├── script.js        # Quiz logic & state management
-└── README.md        # Project documentation
+└── style.css        # Styling, layout & animations
+
+
 ```
 
 ---
